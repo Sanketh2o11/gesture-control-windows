@@ -1,0 +1,8 @@
+.env
+hand_landmarker.task
+.cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
